@@ -1,0 +1,128 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:7zip:7zip:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc-c++",
+      "make"
+    ],
+    "Obsoletes": [
+      "p7zip < 16.03",
+      "p7zip-plugins < 16.03"
+    ],
+    "Provides": [
+      "p7zip = 25.01-1",
+      "p7zip-plugins = 25.01-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/7zip@25.01-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f099e4d99768622c6a972dcff4f8466594a7682cade2c1efbf86550ce0618fe5",
+  "metadata_format": 2,
+  "package_dir": "7zip",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/7zip.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "7zip-25.01.tar.zst",
+        "gost12": "c2c080fed67b6de31a1ed4fda23490df0dfe13df128f165a332259ff7fc55792",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "7zip-25.01.tar.zst",
+        "remote_url": null,
+        "sha256": "93638b514c03a4796079faf4baa9f926d5249dc17f0126fadd0b614c9b20a5cb",
+        "size": 2119653,
+        "token": "7zip-25.01.tar.zst",
+        "wanted": "7zip-25.01.tar.zst"
+      },
+      {
+        "dst_name": "strip-rar-support.sh",
+        "gost12": "3f8e81d4ad9767ee960b5205c13dc4f6271c4f782f738bc6520188f1f1641927",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "strip-rar-support.sh",
+        "remote_url": null,
+        "sha256": "66c52cf04e5deeacaf0f8e99b70df30447b339be49d1afaadfe587a5200225ce",
+        "size": 4935,
+        "token": "strip-rar-support.sh",
+        "wanted": "strip-rar-support.sh"
+      },
+      {
+        "dst_name": "7zip-find-so-in-libexec.diff",
+        "gost12": "30f930ba10971e44e7d95114a06246972f9e3e4c76296d3b9448c64e70c3c0d4",
+        "index": null,
+        "kind": "Patch",
+        "pool_path": "7zip-find-so-in-libexec.diff",
+        "remote_url": "https://src.fedoraproject.org/rpms/7zip/raw/rawhide/f/7zip-find-so-in-libexec.diff",
+        "sha256": "bf6848ccd1c8b82beb639f0663e5c9279251fefc34c5fd38eb2793b925d571fd",
+        "size": 368,
+        "token": "https://src.fedoraproject.org/rpms/7zip/raw/rawhide/f/7zip-find-so-in-libexec.diff",
+        "wanted": "7zip-find-so-in-libexec.diff"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 2,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "25.01-1",
+    "gost12": "93b20e51f8d95c262777333331eeae4d5fb15caaccedb6d067aaf10ffab916b2",
+    "license": "LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain",
+    "name_tag": "7zip",
+    "preprocessed_sha256": "d3c2da6c42561563f0b8a0e64da988b0faad44b340f840d754bf3256ea501709",
+    "release": "1",
+    "sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e",
+    "summary": "File archiver",
+    "url": "https://7-zip.org",
+    "version": "25.01"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "7-zip.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

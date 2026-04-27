@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://7-zip.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "7zip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "7zip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "25.01-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f099e4d99768622c6a972dcff4f8466594a7682cade2c1efbf86550ce0618fe5"
+        }
+      ],
+      "purl": "pkg:rpm/7zip@25.01-1",
+      "type": "library",
+      "version": "25.01-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "93638b514c03a4796079faf4baa9f926d5249dc17f0126fadd0b614c9b20a5cb"
+        }
+      ],
+      "name": "7zip-25.01.tar.zst",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "7zip-25.01.tar.zst"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "7zip-25.01.tar.zst"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66c52cf04e5deeacaf0f8e99b70df30447b339be49d1afaadfe587a5200225ce"
+        }
+      ],
+      "name": "strip-rar-support.sh",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "strip-rar-support.sh"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "strip-rar-support.sh"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf6848ccd1c8b82beb639f0663e5c9279251fefc34c5fd38eb2793b925d571fd"
+        }
+      ],
+      "name": "7zip-find-so-in-libexec.diff",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/7zip/raw/rawhide/f/7zip-find-so-in-libexec.diff"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "7zip-find-so-in-libexec.diff"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://7-zip.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "7zip",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "7zip"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "25.01-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f099e4d99768622c6a972dcff4f8466594a7682cade2c1efbf86550ce0618fe5"
+        }
+      ],
+      "purl": "pkg:rpm/7zip@25.01-1",
+      "type": "library",
+      "version": "25.01-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

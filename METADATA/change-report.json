@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "7zip",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "25.01-1",
+        "old": "25.01-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "7zip",
+        "old": "7zip"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "25.01",
+        "old": "25.01"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "7zip-25.01.tar.zst",
+        "7zip-find-so-in-libexec.diff",
+        "strip-rar-support.sh"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e",
+      "exists_in_core": true,
+      "new_sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e",
+      "old_lock_sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e"
+    },
+    "spec_file": "7zip.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "7zip",
+  "run_id": "20260427T175349Z"
+}
