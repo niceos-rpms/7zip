@@ -1,5 +1,8 @@
 {
-  "actions": [],
+  "actions": [
+    "spec_updated",
+    "metadata_written"
+  ],
   "diff": {
     "package": "7zip",
     "package_fields": {
@@ -43,9 +46,9 @@
       ]
     },
     "spec": {
-      "changed_vs_dst": false,
+      "changed_vs_dst": true,
       "changed_vs_lock": false,
-      "dst_sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e",
+      "dst_sha256": "d598c13f29e238caaae3e384508c604d9e2e44340492bed7c6d5f90084cccd8b",
       "exists_in_core": true,
       "new_sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e",
       "old_lock_sha256": "836a33a0ed5a4a133b9a8239d3daf2e0cdfb6c586804650f724cee907feabc9e"
@@ -61,5 +64,5 @@
   },
   "mode": "update",
   "package": "7zip",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T134426Z"
 }

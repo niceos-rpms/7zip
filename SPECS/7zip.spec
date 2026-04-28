@@ -44,7 +44,7 @@ Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024
 Vendor:         NiceSOFT
 Distribution:   NiceOS.Core
 BugURL:         https://bugs.niceos.ru/
-VCS:            https://specs.niceos.ru/rmps/%{name}
+VCS:            https://git.niceos.ru/CORE/specs/src/branch/main/%{name}
 
 BuildRequires:  gcc-c++
 BuildRequires:  make
